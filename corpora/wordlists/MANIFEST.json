@@ -25,7 +25,7 @@
       "release_tag": "wordlist-dwyl-english-words"
     },
     {
-      "bytes": 15285730,
+      "bytes": 15288003,
       "files": 104,
       "name": "en-wl-wordlist",
       "release_tag": "wordlist-en-wl-wordlist"
@@ -43,8 +43,8 @@
       "release_tag": "wordlist-google-10000-english"
     },
     {
-      "bytes": 708671463,
-      "files": 314,
+      "bytes": 708669575,
+      "files": 311,
       "name": "kkrypt0nn-wordlists",
       "release_tag": "wordlist-kkrypt0nn-wordlists"
     },
@@ -103,9 +103,9 @@
       "release_tag": "wordlist-wordset-dictionary"
     }
   ],
-  "generated_at": "2026-11-10T20:33:56.608206+00:00",
+  "generated_at": "2026-12-01T22:19:58.150969+00:00",
   "path": "corpora/wordlists",
   "repo": "shemshallah/NaNROUTER",
-  "total_bytes": 5038459088,
-  "total_files": 8770
+  "total_bytes": 5038459473,
+  "total_files": 8767
 }
